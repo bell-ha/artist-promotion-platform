@@ -35,7 +35,7 @@
 
 ## 템플릿 구성
 
-아티스트마다 보여줄 것이 다르다. 같은 틀에 넣으면 누군가는 항상 어색해진다.
+아티스트마다 보여줄 것이 다르다. 같은 틀에 넣으면 누군가는 어색해진다.
 
 <div align="center">
 <table>
@@ -243,7 +243,7 @@ docker compose up --build -d
 # 백엔드를 다른 포트로 띄우려면 frontend/.env.local 에 VITE_API_URL 을 지정한다.
 ```
 
-스키마 생성과 직업 카테고리 시드는 **Alembic 마이그레이션**이 담당한다. 컨테이너는 `alembic upgrade head`를 먼저 돌리고, 실패하면 서버를 띄우지 않는다.
+스키마 생성과 직업 카테고리 시드는 **Alembic 마이그레이션**이 담당한다. 컨테이너는 `alembic upgrade head`를 먼저 실행하고, 실패하면 서버를 시작하지 않는다.
 
 ```bash
 cd backend && alembic upgrade head    # 직접 실행할 때
